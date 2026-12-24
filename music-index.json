@@ -424,6 +424,16 @@
           "type": "music",
           "targetUrl": "",
           "linkLabel": ""
+        },
+        {
+          "filename": "EP004.m4a",
+          "title": "EP004",
+          "durationSeconds": 900.215,
+          "sourceSha": "8149129981f99d20f5e1335dfb3776f038a3d000",
+          "order": 3,
+          "type": "music",
+          "targetUrl": "",
+          "linkLabel": ""
         }
       ]
     }
